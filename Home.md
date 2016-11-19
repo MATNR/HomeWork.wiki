@@ -33,9 +33,6 @@
 - Никита Москальцов
 - Роман Мирзоян
 
-МГТУ им Н.Э.Баумана.
-Группа ИУ5-14, бригада №2, 2016 год.
-
 
 [avatar]: <https://avatars3.githubusercontent.com/u/23258691?v=3&s=200>
 [readme]: <https://github.com/MATNR/HomeWork/blob/master/README.md>
