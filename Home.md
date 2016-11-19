@@ -42,7 +42,7 @@
 [projct]: <https://github.com/MATNR/HomeWork/projects/1>
 
 [habr-style]: <https://habrahabr.ru/post/172091/>
-[wiki-gitmd]: <https://github.com/MATNR/HomeWork/wiki>
+[wiki-gitmd]: <https://github.com/MATNR/HomeWork/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-Git-&-GutHub>
 [wiki-inclu]: <https://github.com/MATNR/HomeWork/wiki>
 [wiki-files]: <https://github.com/MATNR/HomeWork/wiki>
 [wiki-funct]: <https://github.com/MATNR/HomeWork/wiki>
