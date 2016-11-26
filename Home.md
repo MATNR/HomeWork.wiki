@@ -6,6 +6,7 @@
 ## Основное ##
 
 Наиболее важная информация по проекту в [Readme.md][readme]  
+Постановка задачи и основные вопросы [тут][m-task]  
 План/перечень предстоящих работ в [GitHub-projects][projct]  
 
 ## Руководства и справочники ##
@@ -37,6 +38,7 @@
 [avatar]: <https://avatars3.githubusercontent.com/u/23258691?v=3&s=200>
 [readme]: <https://github.com/MATNR/HomeWork/blob/master/README.md>
 [projct]: <https://github.com/MATNR/HomeWork/projects/1>
+[m-task]: <https://github.com/MATNR/HomeWork/wiki/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8>
 
 [habr-style]: <https://habrahabr.ru/post/172091/>
 [wiki-gitmd]: <https://github.com/MATNR/HomeWork/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-Git-&-GutHub>
