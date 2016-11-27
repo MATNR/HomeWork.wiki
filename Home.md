@@ -36,7 +36,7 @@
 
 
 [avatar]: <https://avatars3.githubusercontent.com/u/23258691?v=3&s=200>
-[readme]: <https://github.com/MATNR/HomeWork/blob/master/README.md>
+[readme]: <https://github.com/MATNR/HomeWork/blob/readme-work/README.md>
 [projct]: <https://github.com/MATNR/HomeWork/projects/1>
 [m-task]: <https://github.com/MATNR/HomeWork/wiki/%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8>
 
